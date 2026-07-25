@@ -43,7 +43,7 @@ Discovered archetypes: Luxury Spender, Young Professional, Retiree/Health Focuse
 
 ```bash
 pip install numpy pandas matplotlib scikit-learn umap-learn hdbscan
-python day4_consumer_segmentation.py
+python main.py
 ```
 
 ## Output
